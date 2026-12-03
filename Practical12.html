@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile</title>
+  <style>
+    /* inherited by all child elements */
+    body { font-family: Verdana; color: #333; }
+    h1 { color: purple; }                     /* element */
+    .card { border: 2px solid purple;
+            padding: 15px; width: 300px; }  /* class */
+    #student { background: #f3e8ff; }         /* ID */
+    a[target="_blank"] { color: green; }      /* attribute */
+    div.card p { font-size: 18px; }         /* combined */
+    /* specificity: .card .group beats p */
+    p { color: black; }
+    .card .group { color: red; }
+  </style>
+</head>
+<body>
+  <div class="card" id="student">
+    <h1>Arpita</h1>
+    <p>Roll No: 2610990919</p>
+    <p class="group">Group: G2</p>
+    <a href="https://www.chitkara.edu.in" target="_blank">University</a>
+  </div>
+</body>
+</html>

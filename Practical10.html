@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Page</title>
+  <style>
+    :focus { outline: 3px solid orange; }
+  </style>
+</head>
+<body>
+  <a href="#main">Skip to main content</a>
+  <header>
+    <h1>Student Page</h1>
+  </header>
+  <nav aria-label="Main menu">
+    <a href="#main">Home</a> | <a href="#help">Help</a>
+  </nav>
+  <main id="main">
+    <img src="poster.jpg" alt="Poster of the college Tech Fest" width="300">
+    <form>
+      <p><label for="name">Full name:</label>
+        <input id="name" type="text" required></p>
+      <p><label for="email">Email address:</label>
+        <input id="email" type="email" required></p>
+      <button type="submit">Submit form</button>
+    </form>
+  </main>
+  <footer id="help">Press Tab to move between links and fields.</footer>
+</body>
+</html>

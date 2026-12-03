@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Animation</title>
+  <style>
+    body { font-family: Arial; }
+    img, .card, button { transition: all 0.5s; margin: 10px; }
+    img:hover { transform: rotate(5deg); }
+    .card { width: 220px; padding: 20px; background: #ddd; }
+    .card:hover { transform: scale(1.1); background: skyblue; }
+    button:hover { transform: translateY(-5px); }
+    .ball { width: 40px; height: 40px; border-radius: 50%;
+            background: red; animation: move 3s infinite; }
+    @keyframes move {
+      0%   { margin-left: 0; }
+      50%  { margin-left: 300px; }
+      100% { margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Effects</h1>
+  <img src="poster.jpg" alt="Poster" width="250">
+  <div class="card">Hover over this card</div>
+  <button>Hover Button</button>
+  <div class="ball"></div>
+</body>
+</html>

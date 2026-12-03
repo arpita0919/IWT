@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo Classes</title>
+  <style>
+    body { font-family: Arial; }
+    /* pseudo-classes */
+    a:link { color: blue; }
+    a:hover { color: red; }
+    li:first-child { font-weight: bold; }
+    button:hover { background: orange; }
+    /* pseudo-elements */
+    h1::before { content: "** "; color: green; }
+    h1::after { content: " **"; color: green; }
+  </style>
+</head>
+<body>
+  <h1>Important Links</h1>
+  <ul>
+    <li><a href="#">Time Table</a></li>
+    <li><a href="#">Results</a></li>
+    <li><a href="#">Library</a></li>
+  </ul>
+  <button>Hover over me</button>
+</body>
+</html>

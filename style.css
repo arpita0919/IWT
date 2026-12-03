@@ -1,0 +1,10 @@
+/* External CSS */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f8ff;
+}
+.note {
+  color: green;
+  font-size: 1.2em;
+  text-align: center;
+}

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Portal</title>
+  <style>
+    body { font-family: Arial; margin: 2vw; }
+    header { background: #222; color: white;
+             padding: 1em; min-height: 10vh; }
+    .news { display: grid; gap: 1rem;
+            grid-template-columns: 1fr; }
+    article { border: 1px solid gray; padding: 1rem; }
+    /* tablet */
+    @media (min-width: 600px) {
+      .news { grid-template-columns: 1fr 1fr; }
+    }
+    /* desktop */
+    @media (min-width: 992px) {
+      .news { grid-template-columns: 1fr 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Daily News</h1></header>
+  <div class="news">
+    <article><h2>Sports</h2><p>College team wins match.</p></article>
+    <article><h2>Tech</h2><p>New coding club opens.</p></article>
+    <article><h2>Campus</h2><p>Library timings extended.</p></article>
+  </div>
+</body>
+</html>

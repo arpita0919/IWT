@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    body { font-family: Arial; margin: 20px; }
+    nav { background: navy; padding: 12px; }
+    nav a { color: white; margin-right: 20px; }
+    section { border: 1px solid gray; padding: 10px; margin-top: 10px; }
+    #success { display: none; color: green; }
+    #success:target { display: block; }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#notices">Notices</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <section id="home">
+    <h1>Welcome to the Student Portal</h1>
+  </section>
+  <section id="notices">
+    <h2>Notices</h2>
+    <p>Practical exams start next week.</p>
+  </section>
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form action="#success">
+      <input type="text" placeholder="Your name" required>
+      <input type="text" placeholder="Your message" required>
+      <button>Send</button>
+    </form>
+    <p id="success">Thank you! Your message was sent.</p>
+  </section>
+</body>
+</html>
